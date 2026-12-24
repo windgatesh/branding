@@ -122,5 +122,5 @@ uses it. The files here are exports of that drawing.
 Link files from other repositories through their raw URL:
 
 ```
-https://raw.githubusercontent.com/northlighthq/branding/main/icon/northlight-icon-256.png
+https://raw.githubusercontent.com/windgatesh/branding/main/icon/northlight-icon-256.png
 ```
